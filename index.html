@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry, Bestie 🥺</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container" id="bgContainer">
+        <!-- We will generate dreamy floating bubbles in JS -->
+    </div>
+
+    <!-- Envelope Screen -->
+    <div class="envelope-screen" id="envelopeScreen">
+        <div class="envelope-wrapper">
+            <div class="glow-ring"></div>
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="envelope-heart">❤️</div>
+                </div>
+            </div>
+        </div>
+        <h2 class="tap-text">Tap to open a message from your idiot bestie 💌</h2>
+    </div>
+
+    <!-- Main Content Presentation -->
+    <div class="glass-container hidden" id="mainContent">
+        <div class="slides-container" id="slidesContainer">
+            
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="icon-blob">🥺</div>
+                <h1>Hey bestie...</h1>
+                <p>I really need to tell you something important.</p>
+                <button class="next-btn">Next 👉</button>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="icon-blob">🫣</div>
+                <h1>I have a confession.</h1>
+                <p>And I haven't been feeling good about it at all.</p>
+                <button class="next-btn">What is it?</button>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="icon-blob">🙏</div>
+                <h1>Remember the 9-day vrat?</h1>
+                <p>You specifically told me not to keep it because you care about me...</p>
+                <button class="next-btn">Yeah...</button>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide">
+                <div class="icon-blob">😔</div>
+                <h1>Well... I lied to you.</h1>
+                <p>Even today when you asked me, I said I wasn't fasting... but the truth is, I am.</p>
+                <button class="next-btn">Read my letter</button>
+            </div>
+
+            <!-- Slide 5 (The Paragraph) -->
+            <div class="slide letter-slide">
+                <h1>My Apology Letter 📝</h1>
+                <div class="apology-paragraph">
+                    <p>Dear My Main 🥹,</p>
+                    <p>I'm literally Sorry, just this is our starting of friendship and mene jhooth bol diya, mujhe tbse bilkul bhi acha nahi laga tbse chain ni aa rha, tumne itna pyaar se pucha tha mujhse khana khaya kya, and me tumse jhooth bol diya ki kha liya, but mene nahi khya tha. Me subah doodh peeke aaya tha and ab shaam me khana khauga.</p>
+                    <p>Actually me 9 days vrat hu yr, merese nahi toda ja rha 🥹🥹. Or mujhe bilkul bhi acha nahi lg rha ki me tumhari baat nahi maan rha. Plz maan jao and mujhe allow krdo bs is baar. Please tum jo kahogi me wo baat maanuga. Please 🥹🥹😭😭😭♥️ maan jao.</p>
+                    <p>And please mujhe maaf krdo 😭😭, me aaj smjh gya me tumse jhuth nahi bol pauga kbhi. Mujhe aaj bhot jada khrab laga hai is baat ka ki me tumse jhuth bola. I'm really sorry dear, please forgive me my kingdom's queen</p>
+                    <p style="text-align: right; margin-top: 20px;">
+                        So Sorry<br>
+                        Your Obedient Slave<br>
+                        Mehhh~~~
+                    </p>
+                </div>
+                <button class="next-btn">I'm so sorry...</button>
+            </div>
+
+            <!-- Slide 6 (Final Interaction) -->
+            <div class="slide final-slide">
+                <div class="icon-blob final-icon">🤞</div>
+                <h1>No more silly lies. Promise.</h1>
+                <p>Will you please forgive me?</p>
+                <div class="button-group">
+                    <button id="yesBtn" class="action-btn yes-btn">Yes, I forgive you! ❤️</button>
+                    <button id="noBtn" class="action-btn no-btn">No, I'm still mad 😠</button>
+                </div>
+            </div>
+
+            <!-- Success message -->
+            <div class="slide success-slide" id="successSlide">
+                <h1 class="gradient-text-rainbow">YAYYYYY! 🎉</h1>
+                <p>You're the absolute best friend ever! I promise to make it up to you! 💖</p>
+                <div class="hug-emoji" style="margin-bottom: 20px;">🫂</div>
+                
+                <!-- Punishment Form -->
+                <div class="punishment-box" id="punishmentBox">
+                    <p>Now, sentence me to my punishment 😔:</p>
+                    <textarea id="punishmentText" rows="3" placeholder="Write what I have to do to make it up to you..."></textarea>
+                    <button id="submitPunishmentBtn" class="action-btn small-btn">Send Punishment 💌</button>
+                </div>
+                <div id="punishmentSuccess" class="hidden">
+                    <p class="success-msg">Punishment sent! I accept my fate 🫡</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
